@@ -1,4 +1,4 @@
-# Installation
+Follow these instructions to install the Pattern Tools toolbox in ArcGIS:
 
  1. Download the setup file from the [Latest Release page](https://github.com/EnviroCentre/patterns-toolbox/releases/latest).
  2. Run the installer.
