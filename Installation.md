@@ -1,6 +1,6 @@
 Follow these instructions to install the Patterns toolbox in ArcGIS:
 
- 1. Download the setup file from the [Latest Release page](https://github.com/EnviroCentre/patterns-toolbox/releases/latest).
+ 1. Download the setup file from the [Latest Release page](/EnviroCentre/patterns-toolbox/releases/latest).
  2. Run the installer.
  3. On the "Select python installation to use" page, choose the relevant ArcGIS python environment. This is typically in `C:\Python27\ArcGIS10.x`.
  4. Open ArcMap or ArcExplorer.
